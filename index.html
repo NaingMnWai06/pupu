@@ -1,0 +1,919 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff1f4">
+
+<title>Happy 21st Birthday Bestie! ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* =====================================
+   GLOBAL SETTINGS
+===================================== */
+
+:root {
+  --pink: #f5b8ca;
+  --rose: #d87898;
+  --cream: #fff8f1;
+  --lavender: #e9def7;
+  --dark: #48313e;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+  background: var(--cream);
+  color: var(--dark);
+}
+
+section {
+  min-height: 100vh;
+  position: relative;
+  padding: 90px 7%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.btn {
+  display: inline-block;
+  padding: 16px 32px;
+  background: #d87898;
+  color: white;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 800;
+  margin-top: 35px;
+  box-shadow: 0 8px 25px #d8789850;
+  transition: .35s;
+  animation: bounce 2s infinite;
+}
+
+.btn:hover {
+  background: #ad5578;
+  transform: translateY(-5px);
+}
+
+/* =====================================
+   SECTION 1 - FUNNY INTRODUCTION
+===================================== */
+
+.funny {
+  background:
+    radial-gradient(circle at 10% 20%, #ffe5ad 0 5%, transparent 6%),
+    radial-gradient(circle at 90% 75%, #ffcbd9 0 6%, transparent 7%),
+    linear-gradient(135deg, #fff1db, #fff7ec);
+
+  flex-direction: column;
+  text-align: center;
+}
+
+.funny::before {
+  content: "😂";
+  position: absolute;
+  top: 35px;
+  left: 7%;
+  font-size: 55px;
+  transform: rotate(-20deg);
+}
+
+.funny::after {
+  content: "🤡";
+  position: absolute;
+  bottom: 35px;
+  right: 7%;
+  font-size: 55px;
+  transform: rotate(15deg);
+}
+
+.label {
+  display: inline-block;
+  background: white;
+  color: #d87898;
+  padding: 11px 24px;
+  border-radius: 50px;
+  border: 2px dashed #efabc0;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+.funny h1 {
+  font-size: clamp(34px, 5vw, 65px);
+  line-height: 1.2;
+  font-weight: 800;
+  color: #49323e;
+}
+
+.funny h1 span {
+  color: #df7598;
+}
+
+.funny .subtitle {
+  color: #987d89;
+  margin: 20px 0 45px;
+  line-height: 1.8;
+}
+
+.funny-gallery {
+  width: 100%;
+  max-width: 1050px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.funny-card {
+  background: white;
+  padding: 12px 12px 20px;
+  border-radius: 15px;
+  box-shadow: 0 12px 35px #9b697520;
+  position: relative;
+  transform: rotate(-3deg);
+  transition: .4s;
+}
+
+.funny-card:nth-child(2) {
+  transform: rotate(3deg) translateY(-15px);
+}
+
+.funny-card:nth-child(3) {
+  transform: rotate(-2deg);
+}
+
+.funny-card:hover {
+  transform: rotate(0) translateY(-12px) scale(1.04);
+  z-index: 3;
+}
+
+.funny-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.funny-card p {
+  margin-top: 15px;
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.sticker {
+  position: absolute;
+  top: -15px;
+  right: -10px;
+  background: #ffdf81;
+  color: #624b39;
+  padding: 9px 13px;
+  border-radius: 50px;
+  font-weight: 800;
+  font-size: 12px;
+  transform: rotate(12deg);
+  z-index: 2;
+}
+
+/* =====================================
+   SECTION 2 - ROMANTIC TRANSITION
+===================================== */
+
+.surprise {
+  background: linear-gradient(
+    135deg,
+    #fff0f3,
+    #f0e4fb,
+    #fff8f0
+  );
+  flex-direction: column;
+  text-align: center;
+  overflow: hidden;
+}
+
+.small-title {
+  color: #c47b99;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 4px;
+}
+
+.surprise h2 {
+  font-family: 'Great Vibes', cursive;
+  color: #b65f82;
+  font-size: clamp(55px, 8vw, 100px);
+  margin: 25px 0;
+  font-weight: 400;
+}
+
+.surprise p {
+  max-width: 650px;
+  color: #806d7b;
+  line-height: 2;
+  font-size: 17px;
+}
+
+.floating-heart {
+  position: absolute;
+  bottom: -50px;
+  color: #e98da8;
+  font-size: 25px;
+  opacity: .5;
+  animation: float 9s linear infinite;
+}
+
+.floating-heart:nth-child(1) {
+  left: 10%;
+  animation-delay: 0s;
+}
+
+.floating-heart:nth-child(2) {
+  left: 30%;
+  animation-delay: 3s;
+}
+
+.floating-heart:nth-child(3) {
+  left: 55%;
+  animation-delay: 1s;
+}
+
+.floating-heart:nth-child(4) {
+  left: 80%;
+  animation-delay: 5s;
+}
+
+.floating-heart:nth-child(5) {
+  left: 95%;
+  animation-delay: 2s;
+}
+
+/* =====================================
+   SECTION 3 - MEMORY GALLERY
+===================================== */
+
+.memories {
+  background: #fffaf7;
+  flex-direction: column;
+  text-align: center;
+}
+
+.heading {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(35px, 5vw, 55px);
+  color: #80546a;
+  margin-bottom: 15px;
+}
+
+.description {
+  color: #a38a97;
+  font-size: 14px;
+  margin-bottom: 55px;
+}
+
+.memory-grid {
+  width: 100%;
+  max-width: 1100px;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 25px;
+}
+
+.memory-card {
+  background: white;
+  padding: 12px 12px 22px;
+  border-radius: 15px;
+  box-shadow: 0 12px 35px #8f5a6318;
+  grid-column: span 2;
+  transition: .4s;
+}
+
+.memory-card:nth-child(4) {
+  grid-column: 2 / span 2;
+}
+
+.memory-card:nth-child(5) {
+  grid-column: 4 / span 2;
+}
+
+.memory-card:hover {
+  transform: translateY(-12px) rotate(-1deg);
+  box-shadow: 0 20px 40px #c9859d30;
+}
+
+.memory-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: .4s;
+}
+
+.memory-card:hover img {
+  transform: scale(.98);
+}
+
+.memory-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  color: #a45f7d;
+  margin-top: 18px;
+}
+
+.memory-card p {
+  color: #9d8792;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-top: 8px;
+}
+
+/* =====================================
+   SECTION 4 - BIRTHDAY LETTER
+===================================== */
+
+.letter-section {
+  background: linear-gradient(135deg, #f9e9ee, #f1e9fa);
+}
+
+.letter {
+  width: 100%;
+  max-width: 760px;
+  background: #fffdf9;
+  padding: 65px 55px;
+  border-radius: 6px;
+  box-shadow: 0 25px 70px #79576b20;
+  text-align: center;
+  position: relative;
+}
+
+.letter::before {
+  content: "♥";
+  position: absolute;
+  top: 20px;
+  left: 25px;
+  color: #e9a1b8;
+  font-size: 30px;
+}
+
+.letter::after {
+  content: "✧";
+  position: absolute;
+  bottom: 15px;
+  right: 25px;
+  color: #c49cce;
+  font-size: 40px;
+}
+
+.letter h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(45px, 7vw, 75px);
+  color: #ae6685;
+  margin: 25px 0;
+  font-weight: 400;
+}
+
+.letter p {
+  color: #786774;
+  font-size: 15px;
+  line-height: 2.2;
+  margin-bottom: 20px;
+}
+
+.signature {
+  font-family: 'Great Vibes', cursive;
+  font-size: 40px;
+  color: #b65e83;
+  margin-top: 25px;
+}
+
+/* =====================================
+   SECTION 5 - FINAL SURPRISE
+===================================== */
+
+.final {
+  background: linear-gradient(
+    145deg,
+    #f8dce7,
+    #e9ddf5,
+    #fff1e9
+  );
+  text-align: center;
+  overflow: hidden;
+}
+
+.final-content {
+  max-width: 750px;
+  position: relative;
+  z-index: 2;
+}
+
+.gift {
+  font-size: 90px;
+  display: inline-block;
+  animation: gift 2s ease-in-out infinite;
+}
+
+.final h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(60px, 9vw, 105px);
+  font-weight: 400;
+  color: #ad6385;
+  margin: 20px 0;
+}
+
+.final p {
+  font-size: 16px;
+  line-height: 2;
+  color: #806a7a;
+}
+
+.final .ending {
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  font-weight: 600;
+  color: #a65378;
+  margin-top: 30px;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-top: 35px;
+  padding: 14px 30px;
+  color: #a65378;
+  border: 1px solid #cf91a9;
+  border-radius: 50px;
+  transition: .3s;
+}
+
+.back-btn:hover {
+  background: white;
+}
+
+/* =====================================
+   ANIMATIONS
+===================================== */
+
+@keyframes float {
+  0% {
+    transform: translateY(0) rotate(0);
+    opacity: 0;
+  }
+
+  20% {
+    opacity: .6;
+  }
+
+  100% {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes gift {
+  0%, 100% {
+    transform: rotate(-8deg) scale(1);
+  }
+
+  50% {
+    transform: rotate(8deg) scale(1.12);
+  }
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 768px) {
+
+  section {
+    padding: 75px 6%;
+  }
+
+  .funny-gallery {
+    grid-template-columns: 1fr;
+    max-width: 340px;
+    gap: 35px;
+  }
+
+  .funny-card,
+  .funny-card:nth-child(2),
+  .funny-card:nth-child(3) {
+    transform: rotate(0);
+  }
+
+  .funny-card img {
+    height: 280px;
+  }
+
+  .memory-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .memory-card,
+  .memory-card:nth-child(4),
+  .memory-card:nth-child(5) {
+    grid-column: auto;
+  }
+
+  .memory-card:last-child {
+    grid-column: 1 / -1;
+    max-width: 75%;
+    justify-self: center;
+  }
+
+  .memory-card img {
+    height: 190px;
+  }
+
+  .memory-card h3 {
+    font-size: 16px;
+  }
+
+  .letter {
+    padding: 55px 25px;
+  }
+}
+
+@media (max-width: 380px) {
+  .memory-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .memory-card:last-child {
+    max-width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =====================================
+     1. FUNNY BIRTHDAY INTRODUCTION
+     Replace these 3 image paths.
+===================================== -->
+
+<section class="funny" id="home">
+
+  <div class="label">
+    ⚠️ OFFICIAL BIRTHDAY ROAST ⚠️
+  </div>
+
+  <h1>
+    WAIT... YOU'RE REALLY<br>
+    <span>21 NOW?! 😂</span>
+  </h1>
+
+  <p class="subtitle">
+    21 years of existence...<br>
+    And still acting like this? 😭<br>
+    Happy Birthday, Bestie! 🤭
+  </p>
+
+  <div class="funny-gallery">
+
+    <div class="funny-card">
+      <span class="sticker">OMG 😭</span>
+
+      <img src="foto/B!.jpg"
+           alt="Funny birthday picture 1">
+
+      <p>When you think you're the main character 💀</p>
+    </div>
+
+    <div class="funny-card">
+      <span class="sticker">HELP 😂</span>
+
+      <img src="foto/B2.jpg"
+           alt="Funny birthday picture 2">
+
+      <p>21 years old but still no maturity 🤣</p>
+    </div>
+
+    <div class="funny-card">
+      <span class="sticker">CAUGHT 📸</span>
+
+      <img src="foto/B3.jpg"
+           alt="Funny birthday picture 3">
+
+      <p>Someone please explain this picture 😭</p>
+    </div>
+
+  </div>
+
+  <a href="#surprise" class="btn">
+    Continue if you dare 🤭 ↓
+  </a>
+
+</section>
+
+
+<!-- =====================================
+     2. UNEXPECTED FRIENDSHIP SURPRISE
+===================================== -->
+
+<section class="surprise" id="surprise">
+
+  <div class="floating-heart">♥</div>
+  <div class="floating-heart">♡</div>
+  <div class="floating-heart">♥</div>
+  <div class="floating-heart">♡</div>
+  <div class="floating-heart">♥</div>
+
+  <span class="small-title">
+    WAIT... ONE MORE THING
+  </span>
+
+  <h2>Okay, jokes aside...</h2>
+
+  <p>
+    You deserve something beautiful.
+
+    Because behind all those funny moments,
+    there is someone incredibly special.
+
+    Someone whose existence makes this world
+    a little brighter.
+  </p>
+
+  <p style="margin-top:25px">
+    You're officially 21 now.
+
+    And I just want you to know how lucky
+    I am to have a friend like you. ❤️
+  </p>
+
+  <a href="#memories" class="btn">
+    Discover Your Memories ✨
+  </a>
+
+</section>
+
+
+<!-- =====================================
+     3. FIVE BEAUTIFUL MEMORY PHOTOS
+     Replace memory-1.jpg to memory-5.jpg.
+===================================== -->
+
+<section class="memories" id="memories">
+
+  <h2 class="heading">
+    A Collection of You ♡
+  </h2>
+
+  <p class="description">
+    Five little moments, countless beautiful memories.
+  </p>
+
+  <div class="memory-grid">
+
+    <div class="memory-card">
+
+      <img src="foto/photo_4_2026-12-30_23-23-47.jpg"
+           alt="Memory photo 1">
+
+      <h3>Your Beautiful Smile</h3>
+
+      <p>
+        Some smiles have the power to make
+        an ordinary day extraordinary.
+      </p>
+
+    </div>
+
+    <div class="memory-card">
+
+      <img src="foto/photo_2026-12-30_23-23-02.jpg"
+           alt="Memory photo 2">
+
+      <h3>Simply You</h3>
+
+      <p>
+        Never forget how amazing you are,
+        even on your simplest days.
+      </p>
+
+    </div>
+
+    <div class="memory-card">
+
+      <img src="foto/photo_1_2026-12-30_23-23-47.jpg"
+           alt="Memory photo 3">
+
+      <h3>Little Sunshine</h3>
+
+      <p>
+        Your presence brings happiness
+        in ways words cannot explain.
+      </p>
+
+    </div>
+
+    <div class="memory-card">
+
+      <img src="foto/G.png"
+           alt="Memory photo 4">
+
+      <h3>Precious Moments</h3>
+
+      <p>
+        It's the little things that become
+        the biggest memories.
+      </p>
+
+    </div>
+
+    <div class="memory-card">
+
+      <img src="foto/G!..jpg"
+           alt="Memory photo 5">
+
+      <h3>One of a Kind</h3>
+
+      <p>
+        There is nobody quite like you,
+        and that's your magic.
+      </p>
+
+    </div>
+
+  </div>
+
+  <a href="#letter" class="btn">
+    There's a Letter for You 💌
+  </a>
+
+</section>
+
+
+<!-- =====================================
+     4. HEARTFELT 21ST BIRTHDAY LETTER
+     Edit the message and sender name here.
+===================================== -->
+
+<section class="letter-section" id="letter">
+
+  <div class="letter">
+
+    <span class="small-title">
+      A LITTLE LETTER FROM MY HEART
+    </span>
+
+    <h2>Happy 21st Birthday!</h2>
+
+    <p>
+      First of all, I hope you know how special you are.
+
+      Today is not just another day.
+      It's the day someone as wonderful as you
+      came into this world.
+    </p>
+
+    <p>
+      Welcome to 21!
+
+      I wish you endless happiness,
+      genuine smiles, peaceful days,
+      unforgettable adventures,
+      and every little thing your heart
+      has been wishing for.
+    </p>
+
+    <p>
+      Thank you for all the laughs,
+      crazy moments, random conversations,
+      and beautiful memories.
+
+      Life is definitely more interesting
+      with a friend like you.
+    </p>
+
+    <p>
+      May you always find reasons to smile,
+      strength when life gets difficult,
+      and people who remind you
+      how precious you are.
+    </p>
+
+    <p>
+      Never stop chasing your dreams.
+      Never lose your beautiful personality.
+
+      And remember, no matter how old you get,
+      you'll always be that crazy friend I know. 😂
+    </p>
+
+    <p>
+      Enjoy every second of being 21.
+      You deserve all the beautiful things
+      life has to offer.
+    </p>
+
+    <div class="signature">
+      Your crazy friend ❤️
+    </div>
+
+    <!-- CHANGE THIS TO YOUR NAME -->
+
+    <p style="font-size:13px; margin-top:10px">
+      With lots of love and friendship ♡
+    </p>
+
+    <a href="#final" class="btn">
+      One Last Surprise 🎁
+    </a>
+
+  </div>
+
+</section>
+
+
+<!-- =====================================
+     5. FINAL BIRTHDAY SURPRISE
+===================================== -->
+
+<section class="final" id="final">
+
+  <div class="final-content">
+
+    <div class="gift">🎂</div>
+
+    <h2>Cheers to 21!</h2>
+
+    <p>
+      May this new chapter of your life
+      be filled with beautiful surprises,
+      endless laughter, unforgettable memories,
+      and dreams that finally come true.
+    </p>
+
+    <p class="ending">
+      21 looks beautiful on you! ❤️
+    </p>
+
+    <p style="margin-top:35px; font-size:28px">
+      ✨ 🌷 💗 🦋 🌙 🎀
+    </p>
+
+    <p style="margin-top:25px">
+      This isn't just a birthday website.
+      It's a little reminder that
+      you're an amazing person
+      and an even more amazing friend.
+    </p>
+
+    <a href="#home" class="back-btn">
+      ↻ Watch Again
+    </a>
+
+  </div>
+
+</section>
+
+</body>
+</html>
